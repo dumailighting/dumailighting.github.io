@@ -10,101 +10,101 @@
 
 <style>
 :root {
-    --bg: #080b16;
-    --panel: #10172a;
-    --cyan: #00d9ff;
-    --purple: #a855f7;
-    --white: #f5f7ff;
-    --muted: #a5b0c7;
+    --bg:#080b16;
+    --panel:#10172a;
+    --cyan:#00d9ff;
+    --purple:#a855f7;
+    --white:#f5f7ff;
+    --muted:#a5b0c7;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: var(--bg);
-    color: var(--white);
-    line-height: 1.6;
+    font-family:Arial,sans-serif;
+    background:var(--bg);
+    color:var(--white);
+    line-height:1.6;
 }
 
 a {
-    text-decoration: none;
-    color: inherit;
+    text-decoration:none;
+    color:inherit;
 }
 
 header {
-    position: fixed;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-    background: rgba(8,11,22,.94);
-    border-bottom: 1px solid rgba(0,217,255,.2);
-    backdrop-filter: blur(15px);
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgba(8,11,22,.95);
+    border-bottom:1px solid rgba(0,217,255,.2);
+    backdrop-filter:blur(15px);
 }
 
 .navbar {
-    max-width: 1200px;
-    margin: auto;
-    padding: 15px 22px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    max-width:1200px;
+    margin:auto;
+    padding:15px 22px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
 }
 
 .logo {
-    font-size: 21px;
-    font-weight: 900;
-    letter-spacing: 1px;
-    background: linear-gradient(90deg,var(--cyan),var(--purple));
-    -webkit-background-clip: text;
-    color: transparent;
+    font-size:21px;
+    font-weight:900;
+    letter-spacing:1px;
+    background:linear-gradient(90deg,var(--cyan),var(--purple));
+    -webkit-background-clip:text;
+    color:transparent;
 }
 
 .nav-links {
-    display: flex;
-    gap: 23px;
-    align-items: center;
+    display:flex;
+    gap:23px;
+    align-items:center;
 }
 
 .nav-links a {
-    font-size: 13px;
-    color: var(--muted);
-    transition: .3s;
+    font-size:13px;
+    color:var(--muted);
+    transition:.3s;
 }
 
 .nav-links a:hover {
-    color: var(--cyan);
+    color:var(--cyan);
 }
 
 .menu-btn {
-    display: none;
-    background: none;
-    border: 0;
-    color: white;
-    font-size: 27px;
-    cursor: pointer;
+    display:none;
+    background:none;
+    border:0;
+    color:white;
+    font-size:27px;
+    cursor:pointer;
 }
 
 section {
-    padding: 95px 22px;
-    scroll-margin-top: 65px;
+    padding:95px 22px;
+    scroll-margin-top:65px;
 }
 
 .container {
-    max-width: 1150px;
-    margin: auto;
+    max-width:1150px;
+    margin:auto;
 }
 
 .hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    text-align: center;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
     background:
         radial-gradient(circle at 20% 30%,rgba(0,217,255,.12),transparent 35%),
         radial-gradient(circle at 80% 60%,rgba(168,85,247,.15),transparent 35%),
@@ -112,151 +112,151 @@ section {
 }
 
 .hero-content {
-    max-width: 850px;
-    margin: auto;
+    max-width:850px;
+    margin:auto;
 }
 
 .eyebrow {
-    color: var(--cyan);
-    letter-spacing: 4px;
-    font-size: 12px;
-    font-weight: bold;
-    margin-bottom: 18px;
+    color:var(--cyan);
+    letter-spacing:4px;
+    font-size:12px;
+    font-weight:bold;
+    margin-bottom:18px;
 }
 
 .hero h1 {
-    font-size: clamp(38px,7vw,75px);
-    line-height: 1.12;
-    font-weight: 900;
-    margin-bottom: 22px;
+    font-size:clamp(38px,7vw,75px);
+    line-height:1.12;
+    font-weight:900;
+    margin-bottom:22px;
 }
 
 .gradient {
-    background: linear-gradient(90deg,var(--cyan),#6d8cff,var(--purple));
-    -webkit-background-clip: text;
-    color: transparent;
+    background:linear-gradient(90deg,var(--cyan),#6d8cff,var(--purple));
+    -webkit-background-clip:text;
+    color:transparent;
 }
 
 .hero p {
-    max-width: 650px;
-    margin: auto;
-    color: var(--muted);
-    font-size: 16px;
+    max-width:650px;
+    margin:auto;
+    color:var(--muted);
+    font-size:16px;
 }
 
 .actions {
-    display: flex;
-    justify-content: center;
-    gap: 13px;
-    flex-wrap: wrap;
-    margin-top: 32px;
+    display:flex;
+    justify-content:center;
+    gap:13px;
+    flex-wrap:wrap;
+    margin-top:32px;
 }
 
 .btn {
-    display: inline-block;
-    padding: 13px 24px;
-    border-radius: 9px;
-    font-weight: bold;
-    font-size: 14px;
-    transition: .3s;
-    cursor: pointer;
+    display:inline-block;
+    padding:13px 24px;
+    border-radius:9px;
+    font-weight:bold;
+    font-size:14px;
+    transition:.3s;
+    cursor:pointer;
 }
 
 .btn-primary {
-    color: #050a16;
-    background: linear-gradient(90deg,var(--cyan),#8b5cf6);
+    color:#050a16;
+    background:linear-gradient(90deg,var(--cyan),#8b5cf6);
 }
 
 .btn-outline {
-    border: 1px solid var(--cyan);
-    color: var(--cyan);
+    border:1px solid var(--cyan);
+    color:var(--cyan);
 }
 
 .btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 0 22px rgba(0,217,255,.22);
+    transform:translateY(-3px);
+    box-shadow:0 0 22px rgba(0,217,255,.22);
 }
 
 .section-title {
-    text-align: center;
-    margin-bottom: 45px;
+    text-align:center;
+    margin-bottom:45px;
 }
 
 .section-title h2 {
-    font-size: clamp(27px,4vw,40px);
-    margin-bottom: 10px;
+    font-size:clamp(27px,4vw,40px);
+    margin-bottom:10px;
 }
 
 .section-title p {
-    color: var(--muted);
+    color:var(--muted);
 }
 
 .products {
-    background: #0b1020;
+    background:#0b1020;
 }
 
 .product-grid,
 .feature-grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
 }
 
 .product-card,
 .feature-card,
 .app-card {
-    background: linear-gradient(145deg,#131d33,#0c1222);
-    border: 1px solid rgba(0,217,255,.14);
-    border-radius: 15px;
-    padding: 27px;
-    transition: .3s;
+    background:linear-gradient(145deg,#131d33,#0c1222);
+    border:1px solid rgba(0,217,255,.14);
+    border-radius:15px;
+    padding:27px;
+    transition:.3s;
 }
 
 .product-card:hover,
 .feature-card:hover {
-    transform: translateY(-5px);
-    border-color: var(--cyan);
-    box-shadow: 0 10px 35px rgba(0,217,255,.08);
+    transform:translateY(-5px);
+    border-color:var(--cyan);
+    box-shadow:0 10px 35px rgba(0,217,255,.08);
 }
 
 .product-icon {
-    font-size: 35px;
-    margin-bottom: 15px;
+    font-size:35px;
+    margin-bottom:15px;
 }
 
 .product-card h3,
 .feature-card h3 {
-    margin-bottom: 10px;
+    margin-bottom:10px;
 }
 
 .product-card p,
 .feature-card p {
-    color: var(--muted);
-    font-size: 14px;
+    color:var(--muted);
+    font-size:14px;
 }
 
 .features {
-    background: var(--bg);
+    background:var(--bg);
 }
 
 .feature-card {
-    text-align: center;
+    text-align:center;
 }
 
 .feature-card .product-icon {
-    font-size: 32px;
+    font-size:32px;
 }
 
 .about-content {
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-    color: var(--muted);
-    font-size: 15px;
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    color:var(--muted);
+    font-size:15px;
 }
 
 .about-content strong {
-    color: var(--cyan);
+    color:var(--cyan);
 }
 
 .application {
@@ -266,158 +266,158 @@ section {
 }
 
 .app-card {
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-    padding: 42px 25px;
-    border-color: rgba(168,85,247,.35);
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    padding:42px 25px;
+    border-color:rgba(168,85,247,.35);
 }
 
 .app-logo {
-    width: 115px;
-    height: 115px;
-    margin: 0 auto 20px;
-    border-radius: 25px;
-    background: linear-gradient(145deg,#101a30,#080b16);
-    border: 1px solid rgba(0,217,255,.5);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 42px;
-    font-weight: 900;
-    color: var(--cyan);
-    box-shadow: 0 0 30px rgba(0,217,255,.12);
+    width:115px;
+    height:115px;
+    margin:0 auto 20px;
+    border-radius:25px;
+    background:linear-gradient(145deg,#101a30,#080b16);
+    border:1px solid rgba(0,217,255,.5);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:42px;
+    font-weight:900;
+    color:var(--cyan);
+    box-shadow:0 0 30px rgba(0,217,255,.12);
 }
 
 .app-card p {
-    max-width: 620px;
-    margin: 12px auto;
-    color: var(--muted);
+    max-width:620px;
+    margin:12px auto;
+    color:var(--muted);
 }
 
 .app-features {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 23px 0;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:23px 0;
 }
 
 .app-features span {
-    font-size: 12px;
-    color: var(--cyan);
-    border: 1px solid rgba(0,217,255,.25);
-    background: rgba(0,217,255,.05);
-    padding: 7px 12px;
-    border-radius: 30px;
+    font-size:12px;
+    color:var(--cyan);
+    border:1px solid rgba(0,217,255,.25);
+    background:rgba(0,217,255,.05);
+    padding:7px 12px;
+    border-radius:30px;
 }
 
 .download-list {
-    max-width: 650px;
-    margin: 30px auto 0;
-    display: grid;
-    gap: 13px;
-    text-align: left;
+    max-width:650px;
+    margin:30px auto 0;
+    display:grid;
+    gap:13px;
+    text-align:left;
 }
 
 .version {
-    background: #0a1120;
-    border: 1px solid rgba(0,217,255,.17);
-    padding: 17px 19px;
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
+    background:#0a1120;
+    border:1px solid rgba(0,217,255,.17);
+    padding:17px 19px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
 }
 
 .version h3 {
-    font-size: 15px;
+    font-size:15px;
 }
 
 .version p {
-    margin: 3px 0 0;
-    font-size: 12px;
+    margin:3px 0 0;
+    font-size:12px;
 }
 
 .version .btn {
-    padding: 10px 16px;
-    font-size: 12px;
-    white-space: nowrap;
+    padding:10px 16px;
+    font-size:12px;
+    white-space:nowrap;
 }
 
 .latest {
-    border-color: var(--cyan);
-    box-shadow: 0 0 18px rgba(0,217,255,.08);
+    border-color:var(--cyan);
+    box-shadow:0 0 18px rgba(0,217,255,.12);
 }
 
 .version-label {
-    display: inline-block;
-    font-size: 10px;
-    padding: 3px 8px;
-    border-radius: 20px;
-    color: #06101b;
-    background: var(--cyan);
-    margin-left: 6px;
-    vertical-align: middle;
+    display:inline-block;
+    font-size:10px;
+    padding:3px 8px;
+    border-radius:20px;
+    color:#06101b;
+    background:var(--cyan);
+    margin-left:6px;
+    vertical-align:middle;
 }
 
 .contact {
-    text-align: center;
+    text-align:center;
 }
 
 .contact p {
-    color: var(--muted);
-    margin-bottom: 25px;
+    color:var(--muted);
+    margin-bottom:25px;
 }
 
 footer {
-    text-align: center;
-    padding: 25px 15px;
-    border-top: 1px solid rgba(0,217,255,.15);
-    color: #8490a8;
-    font-size: 12px;
+    text-align:center;
+    padding:25px 15px;
+    border-top:1px solid rgba(0,217,255,.15);
+    color:#8490a8;
+    font-size:12px;
 }
 
 @media(max-width:800px) {
     .menu-btn {
-        display: block;
+        display:block;
     }
 
     .nav-links {
-        display: none;
-        position: absolute;
-        top: 62px;
-        left: 0;
-        width: 100%;
-        background: #0b1020;
-        flex-direction: column;
-        padding: 20px;
-        border-bottom: 1px solid rgba(0,217,255,.2);
-        gap: 18px;
+        display:none;
+        position:absolute;
+        top:62px;
+        left:0;
+        width:100%;
+        background:#0b1020;
+        flex-direction:column;
+        padding:20px;
+        border-bottom:1px solid rgba(0,217,255,.2);
+        gap:18px;
     }
 
     .nav-links.active {
-        display: flex;
+        display:flex;
     }
 
     .product-grid,
     .feature-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns:1fr;
     }
 
     section {
-        padding: 80px 18px;
+        padding:80px 18px;
     }
 }
 
 @media(max-width:480px) {
     .version {
-        align-items: flex-start;
+        align-items:flex-start;
     }
 
     .version .btn {
-        padding: 9px 12px;
+        padding:9px 12px;
     }
 }
 </style>
@@ -475,22 +475,23 @@ footer {
         </div>
 
         <div class="product-grid">
+
             <article class="product-card">
                 <div class="product-icon">🚘</div>
                 <h3>Automotive Lighting</h3>
-                <p>Pengembangan sistem pencahayaan kendaraan dengan tampilan modern dan karakter yang berbeda.</p>
+                <p>Pengembangan sistem pencahayaan kendaraan dengan tampilan modern.</p>
             </article>
 
             <article class="product-card">
                 <div class="product-icon">🌈</div>
                 <h3>RGB Matrix</h3>
-                <p>Teknologi LED matrix dengan beragam animasi dan efek warna yang dapat dikustomisasi.</p>
+                <p>Teknologi LED matrix dengan beragam animasi dan efek warna.</p>
             </article>
 
             <article class="product-card">
                 <div class="product-icon">💡</div>
                 <h3>LED Controller</h3>
-                <p>Sistem pengendali LED untuk mengatur efek, warna, kecepatan, dan tingkat kecerahan.</p>
+                <p>Sistem pengendali LED untuk mengatur efek, warna, kecepatan, dan kecerahan.</p>
             </article>
 
             <article class="product-card">
@@ -510,6 +511,7 @@ footer {
                 <h3>Smart Control</h3>
                 <p>Pengendalian perangkat LED melalui aplikasi DUMAI LIGHTING.</p>
             </article>
+
         </div>
     </div>
 </section>
@@ -523,6 +525,7 @@ footer {
         </div>
 
         <div class="feature-grid">
+
             <article class="feature-card">
                 <div class="product-icon">🎨</div>
                 <h3>RGB Color Control</h3>
@@ -540,6 +543,7 @@ footer {
                 <h3>Smart Application</h3>
                 <p>Kontrol perangkat melalui aplikasi Android.</p>
             </article>
+
         </div>
     </div>
 </section>
@@ -576,6 +580,7 @@ footer {
         </div>
 
         <div class="app-card">
+
             <div class="app-logo">DL</div>
 
             <h2>DUMAI LIGHTING APP</h2>
@@ -587,7 +592,7 @@ footer {
             </p>
 
             <div class="app-features">
-                <span>100 RGB Effects</span>
+                <span>RGB Effects</span>
                 <span>Brightness Control</span>
                 <span>Speed Control</span>
                 <span>Auto Studio</span>
@@ -596,37 +601,63 @@ footer {
 
             <div class="download-list">
 
+                <!-- V6.0 -->
                 <div class="version latest">
                     <div>
                         <h3>
-                            DUMAI LIGHTING V5.0
+                            DUMAI LIGHTING V6.0
                             <span class="version-label">LATEST</span>
                         </h3>
                         <p>Versi terbaru aplikasi Android.</p>
                     </div>
+
                     <a class="btn btn-primary"
-                       href="DUMAI-LIGHTING-v5.0.apk"
-                       download>DOWNLOAD</a>
+                       href="DUMAI%20LIGHTING%20V6.0.apk"
+                       download>
+                       DOWNLOAD
+                    </a>
                 </div>
 
+                <!-- V5.0 -->
+                <div class="version">
+                    <div>
+                        <h3>DUMAI LIGHTING V5.0</h3>
+                        <p>Versi sebelumnya.</p>
+                    </div>
+
+                    <a class="btn btn-outline"
+                       href="DUMAI-LIGHTING-v5.0.apk"
+                       download>
+                       DOWNLOAD
+                    </a>
+                </div>
+
+                <!-- V4.0 -->
                 <div class="version">
                     <div>
                         <h3>DUMAI LIGHTING V4.0</h3>
                         <p>Versi sebelumnya.</p>
                     </div>
+
                     <a class="btn btn-outline"
                        href="DUMAI-LIGHTING-v4.0.apk"
-                       download>DOWNLOAD</a>
+                       download>
+                       DOWNLOAD
+                    </a>
                 </div>
 
+                <!-- V3.0 -->
                 <div class="version">
                     <div>
                         <h3>DUMAI LIGHTING V3.0</h3>
                         <p>Versi sebelumnya.</p>
                     </div>
+
                     <a class="btn btn-outline"
                        href="DUMAI-LIGHTING-v3.0.apk"
-                       download>DOWNLOAD</a>
+                       download>
+                       DOWNLOAD
+                    </a>
                 </div>
 
             </div>
@@ -635,6 +666,7 @@ footer {
                 Untuk Android. Aktifkan izin instalasi aplikasi dari sumber
                 yang diizinkan jika diminta oleh perangkat.
             </p>
+
         </div>
     </div>
 </section>
@@ -682,7 +714,8 @@ document.querySelectorAll(".nav-links a").forEach(function(link) {
     });
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 </script>
 
 </body>
